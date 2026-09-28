@@ -3,7 +3,7 @@
 I'm Dmytro Zelinskyy
 4-th year Computer Science student at PJAIT, Warsaw - building backend systems and exploring full-stack development. 
 
-<p align="center"> <a href="mailto:dmytrozelinskyy07@gmail.com"><img src="https://img.shields.io/badge/Email-dmytrozelinskyy07%40gmail.com-2563EB?style=flat-square&logo=gmail&logoColor=white" /> </a> 
+<p align="center"> <a href="mailto:dmytrozelinskyy.tech@gmail.com"><img src="https://img.shields.io/badge/Email-dmytrozelinskyy07%40gmail.com-2563EB?style=flat-square&logo=gmail&logoColor=white" /> </a> 
 <img src="https://img.shields.io/badge/Location-Warsaw%2C%20Poland-555555?style=flat-square" /> </p>
 
 ## Currently focused on 
@@ -18,5 +18,3 @@ Backend development - service design, persistence layers, and API architecture a
 <u>Link Shortener</u> - `Java` `Spring`Web app for shortening links with multi-language UI support via resource-based localization.
 
 <u>Hangman Game</u> - `Python` `SQLAlchemy` `CustomTkinter`Desktop game with persistent accounts, secure password hashing, and email notifications. 
-
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=dmytrozelinskyy&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub stats" /> </p>
