@@ -4,7 +4,7 @@ I'm **Dmytro Zelinskyy**, a 4-th year Computer Science student at PJAIT, Warsaw.
 
 <p align="center"> 
   <a href="mailto:dmytrozelinskyy.tech@gmail.com">
-    <img src="https://img.shields.io/badge/Email-dmytrozelinskyy07%40gmail.com-2563EB?style=flat-square&logo=gmail&logoColor=white" /> 
+    <img src="https://img.shields.io/badge/Email-dmytrozelinskyy.tech%40gmail.com-2563EB?style=flat-square&logo=gmail&logoColor=white" />
   </a> 
 <img src="https://img.shields.io/badge/Location-Warsaw%2C%20Poland-555555?style=flat-square" /> 
 </p>
